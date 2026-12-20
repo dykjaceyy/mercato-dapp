@@ -5,10 +5,10 @@
   "license": "Apache-2.0",
   "packageManager": "bun@1.3.14",
   "scripts": {
-    "dev": "next dev --turbopack",
-    "dev:webpack": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node initiate && next dev --turbopack",
+    "dev:webpack": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },
